@@ -1,0 +1,6 @@
+{
+  "name": "M4L Calm Studio",
+  "description": "Max for Live device builder, live synthesizer, and MIDI structure generator for creating relaxing music in Ableton Live across six genres.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
