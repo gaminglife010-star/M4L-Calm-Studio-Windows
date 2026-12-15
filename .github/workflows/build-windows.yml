@@ -18,10 +18,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
 
       - name: Install dependencies
-        run: npm install
+        run: npm install --legacy-peer-deps
 
       - name: Build Windows installer and portable EXE
         run: npm run dist:win
@@ -32,8 +31,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: M4L-Calm-Studio-Windows
-          path: |
-            release/*.exe
+          path: release/*.exe
           if-no-files-found: error
 
       - name: Publish GitHub Release (tags only)
